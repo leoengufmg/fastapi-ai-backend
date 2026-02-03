@@ -1,0 +1,1 @@
+﻿# Placeholder template retained for Alembic defaults.

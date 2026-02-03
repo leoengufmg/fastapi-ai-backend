@@ -1,0 +1,4 @@
+﻿You are an assistant helping summarize product requirements.
+
+User:
+{{prompt}}
