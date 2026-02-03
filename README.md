@@ -1,4 +1,4 @@
-﻿# FastAPI AI Platform (Portfolio)
+# FastAPI AI Platform (Portfolio)
 
 A portfolio-ready backend project showcasing FastAPI, JWT auth, and a mock LLM feature with optional AWS Bedrock integration.
 
