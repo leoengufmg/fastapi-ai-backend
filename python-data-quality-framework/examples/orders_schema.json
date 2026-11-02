@@ -1,0 +1,13 @@
+{
+  "columns": {
+    "order_id": {"type": "integer", "nullable": false, "unique": true},
+    "customer": {"type": "string", "nullable": false},
+    "amount": {"type": "number", "nullable": false},
+    "status": {"type": "string", "nullable": false},
+    "updated_at": {"type": "datetime", "nullable": false}
+  },
+  "rules": [
+    {"column": "amount", "op": "ge", "value": 0},
+    {"column": "status", "op": "in", "value": ["paid", "pending"]}
+  ]
+}
