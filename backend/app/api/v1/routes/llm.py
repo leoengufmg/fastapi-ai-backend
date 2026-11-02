@@ -7,5 +7,7 @@ router = APIRouter()
 
 
 @router.post("/complete", response_model=LlmResponse)
-def complete(payload: LlmRequest, svc: LlmService = Depends(LlmService.from_settings)) -> LlmResponse:
+def complete(
+    payload: LlmRequest, svc: LlmService = Depends(LlmService.from_settings)
+) -> LlmResponse:
     return svc.complete(payload)

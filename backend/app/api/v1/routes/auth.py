@@ -10,7 +10,7 @@ from app.core.security import (
 )
 from app.db.session import get_db
 from app.schemas.token import Token, TokenRefresh
-from app.schemas.user import UserCreate, UserOut, UserLogin
+from app.schemas.user import UserCreate, UserLogin, UserOut
 from app.services.user_service import create_user, get_user_by_email
 
 router = APIRouter()
