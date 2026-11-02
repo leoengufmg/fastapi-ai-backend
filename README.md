@@ -1,5 +1,7 @@
 # FastAPI AI Platform (Portfolio)
 
+The repository also contains the [Python Data Quality Framework](python-data-quality-framework/README.md), a standalone CLI project with dataset validation, comparison, tests, and its own CI workflow.
+
 A portfolio-ready backend project showcasing FastAPI, JWT auth, and a mock LLM feature with optional AWS Bedrock integration.
 
 ## Features
